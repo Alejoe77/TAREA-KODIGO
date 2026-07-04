@@ -1,0 +1,4 @@
+[INFO] 2025-01-10 User logged in successfully
+[INFO] 2025-01-10 Background sync completed
+[WARNING] 2025-01-11 Disk space usage at 85%
+[ERROR] 2025-01-11 Failed to connect to database

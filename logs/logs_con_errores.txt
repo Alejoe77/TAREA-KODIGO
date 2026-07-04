@@ -1,0 +1,6 @@
+[INFO] 2025-01-10 User logged in
+[ERROR] 2025-01-10 Failed to connect to database
+[WARNING] Invalid password attempt
+[INFO] 2025-02-31 Date does not exist in calendar
+[CRITICAL] 2025-01-12 Severity level not supported
+Esto es una línea de texto cualquiera que no es un log
